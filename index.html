@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Timer até a data final</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <p class="eyebrow">Contagem regressiva personalizada</p>
+        <h1>Quanto tempo falta até a sua data final?</h1>
+        <p class="subtitle">
+          Escolha uma data e hora, e acompanhe em tempo real as horas, minutos e segundos restantes.
+        </p>
+      </header>
+
+      <section class="controls" aria-label="Escolher data final">
+        <label for="endDate">Data e hora final</label>
+        <div class="input-row">
+          <input id="endDate" type="datetime-local" />
+          <button id="startBtn" type="button">Iniciar</button>
+        </div>
+        <p id="feedback" class="feedback" role="status" aria-live="polite"></p>
+      </section>
+
+      <section class="timer" aria-label="Tempo restante">
+        <div class="time-box">
+          <span id="hours" class="time">00</span>
+          <span class="label">Horas</span>
+        </div>
+        <div class="time-box">
+          <span id="minutes" class="time">00</span>
+          <span class="label">Minutos</span>
+        </div>
+        <div class="time-box">
+          <span id="seconds" class="time">00</span>
+          <span class="label">Segundos</span>
+        </div>
+      </section>
+
+      <footer>
+        <p>Dica: você pode alterar a data final a qualquer momento.</p>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
